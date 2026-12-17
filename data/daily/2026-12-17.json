@@ -1,0 +1,407 @@
+{
+  "snapshot_date": "2026-12-17",
+  "scrape_time": "2026-12-17T00:51:44.763545+00:00",
+  "source_url": "https://www.cmegroup.cn/fed-watch/",
+  "num_meetings": 7,
+  "meetings": [
+    {
+      "tab_label": "27 Jan27",
+      "meeting_date": "2027-01-27",
+      "contract": "ZQF7",
+      "mid_price": "95.8325",
+      "current_target": "400-42519",
+      "timestamp": "",
+      "summary": {
+        "ease": 0,
+        "no_change": 19.6,
+        "hike": 80.4
+      },
+      "rate_probabilities": [
+        {
+          "range": "400-425 (Current)",
+          "now": 19.6,
+          "day1": 17.3,
+          "week1": 23.4,
+          "month1": 25.3
+        },
+        {
+          "range": "425-450",
+          "now": 80.4,
+          "day1": 82.7,
+          "week1": 74.1,
+          "month1": 71.4
+        },
+        {
+          "range": "450-475",
+          "now": 0,
+          "day1": 0,
+          "week1": 2.4,
+          "month1": 3.3
+        }
+      ]
+    },
+    {
+      "tab_label": "17 Mar27",
+      "meeting_date": "2027-03-17",
+      "contract": "ZQH7",
+      "mid_price": "95.5775",
+      "current_target": "400-4256",
+      "timestamp": "",
+      "summary": {
+        "ease": 0,
+        "no_change": 6.6,
+        "hike": 93.4
+      },
+      "rate_probabilities": [
+        {
+          "range": "400-425 (Current)",
+          "now": 6.6,
+          "day1": 5.5,
+          "week1": 7.1,
+          "month1": 8.1
+        },
+        {
+          "range": "425-450",
+          "now": 40.2,
+          "day1": 38.1,
+          "week1": 38.9,
+          "month1": 40.1
+        },
+        {
+          "range": "450-475",
+          "now": 53.2,
+          "day1": 56.3,
+          "week1": 52.3,
+          "month1": 49.5
+        },
+        {
+          "range": "475-500",
+          "now": 0,
+          "day1": 0,
+          "week1": 1.7,
+          "month1": 2.3
+        }
+      ]
+    },
+    {
+      "tab_label": "28 Apr27",
+      "meeting_date": "2027-04-28",
+      "contract": "ZQJ7",
+      "mid_price": "95.4875",
+      "current_target": "400-4254",
+      "timestamp": "",
+      "summary": {
+        "ease": 0,
+        "no_change": 4.8,
+        "hike": 95.2
+      },
+      "rate_probabilities": [
+        {
+          "range": "400-425 (Current)",
+          "now": 4.8,
+          "day1": 4,
+          "week1": 4.5,
+          "month1": 5.5
+        },
+        {
+          "range": "425-450",
+          "now": 30.8,
+          "day1": 29.1,
+          "week1": 27.3,
+          "month1": 29.8
+        },
+        {
+          "range": "450-475",
+          "now": 49.5,
+          "day1": 51.3,
+          "week1": 47.4,
+          "month1": 46.5
+        },
+        {
+          "range": "475-500",
+          "now": 14.8,
+          "day1": 15.7,
+          "week1": 20.1,
+          "month1": 17.4
+        },
+        {
+          "range": "500-525",
+          "now": 0,
+          "day1": 0,
+          "week1": 0.6,
+          "month1": 0.7
+        }
+      ]
+    },
+    {
+      "tab_label": "9 Jun27",
+      "meeting_date": "2027-06-09",
+      "contract": "ZQM7",
+      "mid_price": "95.3725",
+      "current_target": "400-4253",
+      "timestamp": "",
+      "summary": {
+        "ease": 0,
+        "no_change": 3.4,
+        "hike": 96.6
+      },
+      "rate_probabilities": [
+        {
+          "range": "400-425 (Current)",
+          "now": 3.4,
+          "day1": 2.9,
+          "week1": 2.7,
+          "month1": 3.5
+        },
+        {
+          "range": "425-450",
+          "now": 23.5,
+          "day1": 22.4,
+          "week1": 18.3,
+          "month1": 20.9
+        },
+        {
+          "range": "450-475",
+          "now": 44.3,
+          "day1": 45.4,
+          "week1": 39.5,
+          "month1": 40.4
+        },
+        {
+          "range": "475-500",
+          "now": 24.6,
+          "day1": 25.1,
+          "week1": 30.9,
+          "month1": 28.1
+        },
+        {
+          "range": "500-525",
+          "now": 4.2,
+          "day1": 4.1,
+          "week1": 8.3,
+          "month1": 6.9
+        },
+        {
+          "range": "525-550",
+          "now": 0,
+          "day1": 0,
+          "week1": 0.2,
+          "month1": 0.3
+        }
+      ]
+    },
+    {
+      "tab_label": "28 Jul27",
+      "meeting_date": "2027-07-28",
+      "contract": "ZQN7",
+      "mid_price": "95.3525",
+      "current_target": "400-4250",
+      "timestamp": "",
+      "summary": {
+        "ease": 0.1,
+        "no_change": 3.9,
+        "hike": 96
+      },
+      "rate_probabilities": [
+        {
+          "range": "375-400",
+          "now": 0.1,
+          "day1": 0.1,
+          "week1": 0,
+          "month1": 0
+        },
+        {
+          "range": "400-425 (Current)",
+          "now": 3.9,
+          "day1": 3.8,
+          "week1": 2.6,
+          "month1": 3
+        },
+        {
+          "range": "425-450",
+          "now": 24,
+          "day1": 23.4,
+          "week1": 17.3,
+          "month1": 18.6
+        },
+        {
+          "range": "450-475",
+          "now": 43.8,
+          "day1": 44.5,
+          "week1": 38.1,
+          "month1": 37.8
+        },
+        {
+          "range": "475-500",
+          "now": 24.2,
+          "day1": 24.2,
+          "week1": 31.4,
+          "month1": 29.7
+        },
+        {
+          "range": "500-525",
+          "now": 4.1,
+          "day1": 4,
+          "week1": 9.8,
+          "month1": 9.7
+        },
+        {
+          "range": "525-550",
+          "now": 0,
+          "day1": 0,
+          "week1": 0.8,
+          "month1": 1.1
+        }
+      ]
+    },
+    {
+      "tab_label": "15 Sep27",
+      "meeting_date": "2027-09-15",
+      "contract": "ZQU7",
+      "mid_price": "95.3675",
+      "current_target": "400-4250",
+      "timestamp": "",
+      "summary": {
+        "ease": 0.5,
+        "no_change": 5.9,
+        "hike": 93.6
+      },
+      "rate_probabilities": [
+        {
+          "range": "375-400",
+          "now": 0.5,
+          "day1": 0.6,
+          "week1": 0,
+          "month1": 0
+        },
+        {
+          "range": "400-425 (Current)",
+          "now": 5.9,
+          "day1": 6.2,
+          "week1": 2.5,
+          "month1": 2.7
+        },
+        {
+          "range": "425-450",
+          "now": 25.9,
+          "day1": 26,
+          "week1": 17,
+          "month1": 17
+        },
+        {
+          "range": "450-475",
+          "now": 41.9,
+          "day1": 42.1,
+          "week1": 37.7,
+          "month1": 35.9
+        },
+        {
+          "range": "475-500",
+          "now": 22.2,
+          "day1": 21.7,
+          "week1": 31.6,
+          "month1": 30.5
+        },
+        {
+          "range": "500-525",
+          "now": 3.7,
+          "day1": 3.5,
+          "week1": 10.2,
+          "month1": 11.7
+        },
+        {
+          "range": "525-550",
+          "now": 0,
+          "day1": 0,
+          "week1": 1,
+          "month1": 2
+        },
+        {
+          "range": "550-575",
+          "now": 0,
+          "day1": 0,
+          "week1": 0,
+          "month1": 0.1
+        }
+      ]
+    },
+    {
+      "tab_label": "17 Nov27",
+      "meeting_date": "2027-11-17",
+      "contract": "ZQX7",
+      "mid_price": "95.4200",
+      "current_target": "400-4250",
+      "timestamp": "",
+      "summary": {
+        "ease": 2.5,
+        "no_change": 12.8,
+        "hike": 84.7
+      },
+      "rate_probabilities": [
+        {
+          "range": "350-375",
+          "now": 0.2,
+          "day1": 0.2,
+          "week1": 0,
+          "month1": 0
+        },
+        {
+          "range": "375-400",
+          "now": 2.3,
+          "day1": 2.9,
+          "week1": 0.8,
+          "month1": 0.4
+        },
+        {
+          "range": "400-425 (Current)",
+          "now": 12.8,
+          "day1": 14.4,
+          "week1": 7.2,
+          "month1": 4.7
+        },
+        {
+          "range": "425-450",
+          "now": 31.5,
+          "day1": 32.7,
+          "week1": 23.7,
+          "month1": 19.6
+        },
+        {
+          "range": "450-475",
+          "now": 35,
+          "day1": 33.6,
+          "week1": 35.7,
+          "month1": 35.1
+        },
+        {
+          "range": "475-500",
+          "now": 15.8,
+          "day1": 14.2,
+          "week1": 24.7,
+          "month1": 27.9
+        },
+        {
+          "range": "500-525",
+          "now": 2.4,
+          "day1": 2,
+          "week1": 7.2,
+          "month1": 10.3
+        },
+        {
+          "range": "525-550",
+          "now": 0,
+          "day1": 0,
+          "week1": 0.7,
+          "month1": 1.7
+        },
+        {
+          "range": "550-575",
+          "now": 0,
+          "day1": 0,
+          "week1": 0,
+          "month1": 0.1
+        }
+      ]
+    }
+  ]
+}
